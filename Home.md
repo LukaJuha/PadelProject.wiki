@@ -1,10 +1,10 @@
 # Programsko inženjerstvo ak.god 2025./2026
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# PadelTime
+# Projekt: PadelTime
 
 ##### Tim: <TG12.3>
-##### ServeIt
+##### Naziv tima: ServeIt
 
 ##### Nastavnik: Vlado Sruk
 
