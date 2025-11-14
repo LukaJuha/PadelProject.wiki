@@ -1,25 +1,48 @@
 TO DO 
 
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 10. listopada 2025.
+* Prisustvovali: Luka Juha, Vedran Hlupić, Antonio Glavanić, Gabrijel Franković, Armin Kadrić, Josip Viktor Žagar, Matej Brezović
+* Teme sastanka
+	* Raspodjela uloga:
+		* Luka Juha – Voditelj, Full Stack
+		* Antonio Glavanić – Full Stack
+		* Vedran Hlupić - Frontend
+		* Matej Brezović - Backend
+		* Josip Viktor Žagar - Backend
+		* Armin Kadrić - Database + QA testing
+		* Gabriel Franković – Frontend
+
+2. sastanak.
+* Datum: 27. listopada 2025.
+* Prisustvovali: Luka Juha, Vedran Hlupić, Antonio Glavanić, Gabrijel Franković, Josip Viktor Žagar, Armin Kadrić Matej Brezović
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Sastanak za uspostavljanje discorda
+	* Napravili discord server, dogovorili se za podjelu zadataka svakom članu tima.
+
+3. sastanak
+
+* Datum: 9. studenog 2025.
+* Prisustvovali: Luka Juha, Vedran Hlupić, Antonio Glavanić, Gabrijel Franković, Armin Kadrić
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+ * Frontend
+	* Stvaranje web stranice, uređivanje, uspostava OAuth-a
+ * Stvaranje baze podataka
+	* Osmislili strukturu baze podataka
+
+4. sastanak
+* Datum: 13. studenog 2025.
+* Prisustvovali: Luka Juha, Vedran Hlupić, Antonio Glavanić, Matej Brezović
+* Teme sastanka:
+	* Dovšavanje i dogovor za hostanje web stranice
+		* Gledanje tutoriala za render.com
+	* Wiki update
+		* Dovršiti 4. stranicu wikija
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
