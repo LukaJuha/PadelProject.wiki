@@ -56,33 +56,29 @@ _**Kontinuirano osvježavanje**_
 
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+| Aktivnost 							| Luka Juha | Antonio Glavanić | Vedran Hlupić | Matej Brezović | Josip Viktor Žagar | Armin Kadrić | Gabriel Franković |
+|---------------------------------------|-----------|------------------|---------------|----------------|--------------------|--------------|-------------------|
+| Upravljanje projektom       			|2			|				   |      		   |				|					 |				|					|
+| Opis projektnog zadatka     			|1.5		|1				   |1      		   |0.5				|					 |				|					|
+| Funkcionalni zahtjevi	      			|2			|3				   |      		   |1.5				|					 |1				|					|
+| Opis pojedinih obrazaca				|			|2				   |2      		   |				|1			 		 |				|1					|
+| Dijagram obrazaca						|			|2				   |      		   |				|1					 |				|1					|
+| Sekvencijski dijagrami				|			|				   |      		   |				|					 |				|					|
+| Opis ostalih zahtjeva    				|2			|				   |      		   |1.5				|					 |0.5			|					|
+| Arhitektura i dizajn sustava 			|			|4				   |3      		   |				|					 |0.5			|0.5				|
+| Dizajniranje baze podataka 			|0.5		|				   |      		   |1				|0.5				 |2				|					|
+| Dijagram razreda						|			|2				   |      		   |				|					 |				|					|
+| Dijagram stanja						|			|				   |      		   |				|					 |				|					|
+| Dijagram aktivnosti					|			|				   |      		   |				|					 |				|					|
+| Dijagram komponenti					|			|				   |      		   |				|					 |				|					|
+| Proučavanje tehnologije i alata		|2			|2  			   |2      		   |2				|2					 |0.5			|2.5				|
+| Testiranje programskog rješenja		|1.5		|				   |      		   |1.5				|					 |1				|					|
+| Puštanje u pogon						|4			|				   |      		   |				|					 |				|					|
+| Dnevnik sastajanja					|0.5		|				   |      		   |				|					 |				|					|
+| Rad na frontendu						|7			|1				   |4      		   |				|					 |				|2					|
+| Rad na backendu						|1.5		|0.5			   |      		   |6				|5					 |1				|					|
+| izrada baze podataka					|			|				   |      		   |1				|					 |2				|					|
+| izrada prezentacije					|			|				   |      		   |				|					 |				|					|
 
 
 # Dijagram pregleda promjena 
