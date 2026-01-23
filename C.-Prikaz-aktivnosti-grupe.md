@@ -1,5 +1,3 @@
-TO DO 
-
 # Dnevnik sastajanja
 _**Kontinuirano osvježavanje**_
 
@@ -44,6 +42,20 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 	* Wiki update
 		* Dovršiti 4. stranicu wikija
 
+5. sastanak
+* Datum: 12. sijčnja 2025.
+* Prisustvovali: Luka Juha, Vedran Hlupić, Antonio Glavanić
+* Teme sastanka:
+	* Dodavanje kalendara, omogućavanje stvaranja terena i rezerviranja termina 
+	
+6. sastanak
+* Datum: 23. sastanak 2025.
+* Prisustvovali: Luka Juha, Vedran Hlupić, Antonio Glavanić, Gabrijel Franković, Josip Viktor Žagar, Armin Kadrić, Matej Brezović
+* Teme sastanka:
+	* Dovšavanje projekta i hostanje web stranice
+	* Wiki update
+		* Dovršiti wiki do kraja i napravili prezentaciju
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -58,27 +70,27 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 | Aktivnost 							| Luka Juha | Antonio Glavanić | Vedran Hlupić | Matej Brezović | Josip Viktor Žagar | Armin Kadrić | Gabriel Franković |
 |---------------------------------------|-----------|------------------|---------------|----------------|--------------------|--------------|-------------------|
-| Upravljanje projektom       			|2			|				   |      		   |				|					 |				|					|
+| Upravljanje projektom       			|4			|				   |      		   |				|					 |				|					|
 | Opis projektnog zadatka     			|1.5		|1				   |1      		   |0.5				|					 |				|					|
 | Funkcionalni zahtjevi	      			|2			|3				   |      		   |1.5				|					 |1				|					|
 | Opis pojedinih obrazaca				|			|2				   |2      		   |				|1			 		 |				|1					|
 | Dijagram obrazaca						|			|2				   |      		   |				|1					 |				|1					|
 | Sekvencijski dijagrami				|			|				   |      		   |				|					 |				|					|
 | Opis ostalih zahtjeva    				|2			|				   |      		   |1.5				|					 |0.5			|					|
-| Arhitektura i dizajn sustava 			|			|5				   |5      		   |				|					 |0.5			|0.5				|
+| Arhitektura i dizajn sustava 			|			|4				   |3      		   |				|					 |0.5			|0.5				|
 | Dizajniranje baze podataka 			|0.5		|				   |      		   |1				|0.5				 |2				|					|
 | Dijagram razreda						|			|2				   |      		   |				|					 |				|					|
-| Dijagram stanja						|			|				   |      		   |				|					 |				|					|
-| Dijagram aktivnosti					|			|				   |      		   |				|					 |				|					|
-| Dijagram komponenti					|			|				   |      		   |				|					 |				|					|
-| Proučavanje tehnologije i alata		|2			|2  			   |2      		   |2				|2					 |0.5			|2.5				|
-| Testiranje programskog rješenja		|1.5		|				   |      		   |1.5				|					 |1				|					|
-| Puštanje u pogon						|4			|				   |      		   |				|					 |				|					|
-| Dnevnik sastajanja					|0.5		|				   |      		   |				|					 |				|					|
-| Rad na frontendu						|7			|1				   |4      		   |				|					 |				|2					|
-| Rad na backendu						|1.5		|0.5			   |      		   |6				|5					 |1				|					|
-| izrada baze podataka					|			|				   |      		   |1				|					 |2				|					|
-| izrada prezentacije					|			|				   |      		   |				|					 |				|					|
+| Dijagram stanja						|			|				   |      		   |0.5				|					 |				|					|
+| Dijagram aktivnosti					|			|				   |      		   |1				|					 |				|					|
+| Dijagram komponenti					|			|				   |      		   |				|1					 |				|					|
+| Proučavanje tehnologije i alata		|3			|3  			   |4      		   |3				|2					 |0.5			|2.5				|
+| Testiranje programskog rješenja		|2.5		|1				   |      		   |1.5				|					 |1				|					|
+| Puštanje u pogon						|7			|				   |      		   |				|					 |				|					|
+| Dnevnik sastajanja					|0.5		|				   |0.5      	   |				|					 |				|					|
+| Rad na frontendu						|20			|12				   |16      	   |				|					 |				|4					|
+| Rad na backendu						|3.5		|1				   |      		   |12				|8					 |1				|					|
+| izrada baze podataka					|			|				   |      		   |2				|					 |3				|					|
+| izrada prezentacije					|			|0.5			   |2      		   |				|					 |				|					|
 
 
 # Dijagram pregleda promjena 
@@ -91,7 +103,7 @@ na stavku Contributors.
 # Kjučni izazovi i rješenja
 
 * Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+* Opis izazova: Poteškoće s hostingom, tehnički problemi, organiziranost rada...
+* Rješenja: Naučili smo da je važno raditi kontinuirano.
 
 
