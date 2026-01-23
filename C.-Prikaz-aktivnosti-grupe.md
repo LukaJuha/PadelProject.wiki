@@ -85,12 +85,12 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram komponenti					|			|				   |      		   |				|1					 |				|					|
 | Proučavanje tehnologije i alata		|3			|3  			   |4      		   |3				|2					 |0.5			|2.5				|
 | Testiranje programskog rješenja		|2.5		|1				   |      		   |1.5				|					 |1				|					|
-| Puštanje u pogon						|7			|				   |      		   |				|					 |				|					|
+| Puštanje u pogon						|8.5			|				   |      		   |				|					 |				|					|
 | Dnevnik sastajanja					|0.5		|				   |0.5      	   |				|					 |				|					|
 | Rad na frontendu						|20			|12				   |16      	   |				|					 |				|4					|
 | Rad na backendu						|3.5		|1				   |      		   |12				|8					 |1				|					|
 | izrada baze podataka					|			|				   |      		   |2				|					 |3				|					|
-| izrada prezentacije					|			|0.5			   |2      		   |				|					 |				|					|
+| izrada prezentacije					|			|1			   |2.5      		   |				|					 |				|					|
 
 
 # Dijagram pregleda promjena 
